@@ -1299,7 +1299,7 @@ de cada kilometro.
                 La nueva era de la movilidad
               </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-normal text-navy-900 tracking-tight leading-tight">
-                Pilas LiFePO4
+                Pilas de Litio
               </h2>
 
               <div className="mt-8 w-full flex justify-center lg:justify-start">
