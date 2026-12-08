@@ -517,7 +517,7 @@ export const Home: React.FC = () => {
                   window.scrollTo({ top: 0, behavior: 'instant' });
                 }}
               >
-                Apartar sin enganche
+                Apartar
               </Button>
               <Button 
                 variant="secondary-outline" 
