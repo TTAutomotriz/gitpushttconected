@@ -657,7 +657,7 @@ const interiorImages = {
               </div>
 
               <h2 className="mt-3 lg:mt-4 text-lg sm:text-2xl md:text-3xl font-display font-normal tracking-tight text-white underline">
-                Desde 20% de enganche + $982/Semana.
+                Desde 20% de enganche + $982/Semana
               </h2>
             </div>
 
@@ -715,7 +715,7 @@ const interiorImages = {
             </div>
 
             <h2 className="mt-3.5 text-base sm:text-lg font-display font-normal tracking-tight text-white underline">
-              Desde $950 a 142 Semanas
+             Desde 20% de enganche + $982/Semana
             </h2>
           </div>
         </div>
