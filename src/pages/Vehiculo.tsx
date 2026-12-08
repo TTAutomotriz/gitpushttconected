@@ -637,7 +637,7 @@ const interiorImages = {
                 transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
                 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-extrabold text-white tracking-tight leading-tight max-w-4xl text-balance drop-shadow-sm"
               >
-                Model TTe01
+                Modelo TTe01
               </motion.h1>
 
               {/* Div de los 3 iconos con texto (debajo del título y arriba del subtítulo) */}
