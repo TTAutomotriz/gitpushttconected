@@ -1270,9 +1270,7 @@ de cada kilometro.
 
           {/* Below row, centered CTA buttons with 16px gap */}
           <div className="mt-10 flex flex-row justify-center gap-2 sm:gap-5 items-center w-full">
-            <Button variant="primary" className="flex-1 sm:flex-initial sm:w-auto text-xs sm:text-sm px-2 sm:px-6" onClick={() => showAlert('Ficha Técnica Descargada', 'La ficha técnica oficial del modelo S01 Barrio se ha descargado en tus archivos. Si prefieres, podemos enviarla a tu WhatsApp.', <ShieldCheck className="w-10 h-10 text-blue-600" />)}>
-              Ficha Técnica
-            </Button>
+            
             <Button variant="secondary-outline" className="flex-1 sm:flex-initial sm:w-auto text-xs sm:text-sm px-2 sm:px-6" onClick={() => {
               window.history.pushState({}, '', '/vehiculo');
               window.dispatchEvent(new PopStateEvent('popstate'));
